@@ -1,0 +1,2 @@
+# claud
+coisas do claude
